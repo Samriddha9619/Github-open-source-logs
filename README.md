@@ -4,6 +4,14 @@
 
 ---
 
+### PR: Added Transform.process_lhs() (Django)
+* **Ticket:** [#24886](https://code.djangoproject.com/ticket/24886)
+* **PR:** [#19885](https://github.com/django/django/pull/19885)
+* **Status:** 🟢 Approved
+* **Tech Stack:** Python, SQL Compiler, ORM Internals
+
+---
+
 ### PR: Restrict 2PC commit path to only modified shards (Vitess)
 * **PR:** [#19256](https://github.com/vitessio/vitess/pull/19256)
 * **Status:** 🟢 Approved (by Maintainers)
@@ -11,11 +19,11 @@
 
 ---
 
-### PR: Added Transform.process_lhs() (Django)
-* **Ticket:** [#24886](https://code.djangoproject.com/ticket/24886)
-* **PR:** [#19885](https://github.com/django/django/pull/19885)
-* **Status:** 🟢 Approved
-* **Tech Stack:** Python, SQL Compiler, ORM Internals
+### PR: Pool bufio reader and writer to reduce memory allocation (TiProxy)
+* **Ticket:** [#776](https://github.com/pingcap/tiproxy/issues/776)
+* **PR:** [#1085](https://github.com/pingcap/tiproxy/pull/1085)
+* **Status:** 🟣 Merged
+* **Tech Stack:** Go, Memory Management, I/O Buffering
 
 ---
 
@@ -56,14 +64,6 @@
 * **PR:** [#19891](https://github.com/django/django/pull/19891)
 * **Status:** 🟣 Merged
 * **Tech Stack:** Database Schema, Migrations
-
----
-
-### PR: Pool bufio reader and writer to reduce memory allocation (TiProxy)
-* **Ticket:** [#776](https://github.com/pingcap/tiproxy/issues/776)
-* **PR:** [#1085](https://github.com/pingcap/tiproxy/pull/1085)
-* **Status:** 🟣 Merged
-* **Tech Stack:** Go, Memory Management, I/O Buffering
 
 ---
 
