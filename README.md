@@ -1,4 +1,4 @@
-# 🚀 Open Source Contribution Log
+🚀 Open Source Contribution Log
 
 > A collection of my contributions to high-performance systems and frameworks (Vitess, Django, etc.).
 
@@ -56,3 +56,19 @@
 * **PR:** [#19891](https://github.com/django/django/pull/19891)
 * **Status:** 🟣 Merged
 * **Tech Stack:** Database Schema, Migrations
+
+---
+
+### PR: Pool bufio reader and writer to reduce memory allocation (TiProxy)
+* **Ticket:** [#776](https://github.com/pingcap/tiproxy/issues/776)
+* **PR:** [#1085](https://github.com/pingcap/tiproxy/pull/1085)
+* **Status:** 🟣 Merged
+* **Tech Stack:** Go, Memory Management, I/O Buffering
+
+---
+
+### PR: Documented usage and caveats of HTML5 date input in DateInput widget (Django)
+* **Ticket:** [#33113](https://code.djangoproject.com/ticket/33113)
+* **PR:** [#19902](https://github.com/django/django/pull/19902)
+* **Status:** 🟣 Merged
+* **Tech Stack:** Python, HTML5, Django Forms
